@@ -1,0 +1,17 @@
+{
+  "name": "axiorank",
+  "owner": {
+    "name": "AxioRank",
+    "email": "agents@axiorank.com"
+  },
+  "plugins": [
+    {
+      "name": "axiorank",
+      "source": "./",
+      "description": "Block destructive commands, secret exfiltration, and prompt-injected tool results in Claude Code, locally and offline, then mint a signed Coding Session Seal.",
+      "author": {
+        "name": "AxioRank"
+      }
+    }
+  ]
+}

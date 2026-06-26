@@ -1,0 +1,24 @@
+{
+  "name": "axiorank",
+  "displayName": "AxioRank — Govern your coding agent",
+  "version": "0.1.0",
+  "description": "Block destructive commands, secret exfiltration, and prompt-injected tool results in Claude Code, locally and offline, then mint a signed Coding Session Seal.",
+  "author": {
+    "name": "AxioRank",
+    "email": "agents@axiorank.com",
+    "url": "https://www.axiorank.com"
+  },
+  "homepage": "https://www.axiorank.com/coding-agent-security",
+  "repository": "https://github.com/AxioRank/claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "governance",
+    "agent-security",
+    "guardrails",
+    "hooks",
+    "mcp",
+    "provenance",
+    "axiorank"
+  ]
+}
