@@ -1,5 +1,6 @@
 {
   "name": "axiorank",
+  "description": "AxioRank coding-agent governance for Claude Code: block dangerous tool calls and prove the session was governed.",
   "owner": {
     "name": "AxioRank",
     "email": "agents@axiorank.com"
